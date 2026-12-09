@@ -1,20 +1,20 @@
 {
-  "name": "flexpolyline",
-  "package": "flexpolyline",
-  "version": "1.0.0",
-  "title": "مكتبة flexpolyline — مكتبة flexpolyline للغة APL للغة APL",
-  "description": "مكتبة flexpolyline للغة APL. كلمات عربية للغة APL تلف حزمة flexpolyline.",
-  "entry": "flexpolyline_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flexpolyline"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flexpolyline"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flexpolyline"
+ "name": "flexpolyline",
+ "package": "flexpolyline",
+ "version": "1.0.0",
+ "title": "مكتبة flexpolyline للغة APL",
+ "description": "مكتبة flexpolyline للغة APL. كلمات عربية للغة APL تلف حزمة flexpolyline.",
+ "entry": "flexpolyline_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flexpolyline"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flexpolyline"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flexpolyline"
 }
