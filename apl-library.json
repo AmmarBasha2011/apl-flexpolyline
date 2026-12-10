@@ -3,7 +3,7 @@
  "package": "flexpolyline",
  "version": "1.0.0",
  "title": "مكتبة flexpolyline للغة APL",
- "description": "مكتبة flexpolyline للغة APL. كلمات عربية للغة APL تلف حزمة flexpolyline.",
+ "description": "ترميز مسارات الإحداثيات بأسماء عربية: فكّ الترميز وتحويل القيم الموقّعة.",
  "entry": "flexpolyline_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
